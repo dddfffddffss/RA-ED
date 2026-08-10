@@ -1,0 +1,39 @@
+{
+  "name": "exp2_tune_s70_72",
+  "exp": "2",
+  "attrs": {"REPEATS_2": 3, "START_SEED_2": 70},
+  "candidates": {
+    "cnce": [
+      {"lr": 0.003, "sigma": 1.0},
+      {"lr": 0.01, "sigma": 1.0},
+      {"lr": 0.03, "sigma": 1.0},
+      {"lr": 0.01, "sigma": 0.75},
+      {"lr": 0.01, "sigma": 1.5}
+    ],
+    "sm": [
+      {"lr": 0.0001}, {"lr": 0.0003}, {"lr": 0.001},
+      {"lr": 0.003}, {"lr": 0.01}
+    ],
+    "ed": [
+      {"lr": 0.001, "t1": 1.0, "t2": 1.0},
+      {"lr": 0.003, "t1": 1.0, "t2": 1.0},
+      {"lr": 0.01, "t1": 1.0, "t2": 1.0},
+      {"lr": 0.003, "t1": 0.5, "t2": 0.5},
+      {"lr": 0.003, "t1": 2.0, "t2": 2.0}
+    ],
+    "rnce_flow": [
+      {"lr": 0.003, "proposal_update_every": 625, "proposal_update_steps": 50},
+      {"lr": 0.01, "proposal_update_every": 625, "proposal_update_steps": 50},
+      {"lr": 0.03, "proposal_update_every": 625, "proposal_update_steps": 50},
+      {"lr": 0.01, "proposal_update_every": 312, "proposal_update_steps": 50},
+      {"lr": 0.01, "proposal_update_every": 1250, "proposal_update_steps": 50}
+    ],
+    "ra_ed": [
+      {"lr": 0.001, "proposal_update_every": 625, "proposal_update_steps": 50},
+      {"lr": 0.003, "proposal_update_every": 625, "proposal_update_steps": 50},
+      {"lr": 0.01, "proposal_update_every": 625, "proposal_update_steps": 50},
+      {"lr": 0.003, "proposal_update_every": 312, "proposal_update_steps": 50},
+      {"lr": 0.003, "proposal_update_every": 1250, "proposal_update_steps": 50}
+    ]
+  }
+}

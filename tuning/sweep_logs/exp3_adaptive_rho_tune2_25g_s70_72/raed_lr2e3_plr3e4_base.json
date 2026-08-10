@@ -1,0 +1,18 @@
+{
+  "attrs": {
+    "DATASETS_3": [
+      "25gaussians"
+    ],
+    "REPEATS_3": 3,
+    "START_SEED_3": 70,
+    "EVAL_EVERY_3": 500,
+    "N_PLOT_SAMPLES_3": 32,
+    "LANGEVIN_STEPS_3": 10
+  },
+  "methods": {
+    "ra_ed": {
+      "lr": 0.002,
+      "proposal_lr": 0.0003
+    }
+  }
+}

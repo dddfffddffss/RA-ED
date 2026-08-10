@@ -1,0 +1,12 @@
+{
+  "attrs": {
+    "REPEATS_1": 3,
+    "START_SEED_1": 70
+  },
+  "methods": {
+    "cnce": {
+      "lr": 0.01,
+      "sigma": 0.75
+    }
+  }
+}

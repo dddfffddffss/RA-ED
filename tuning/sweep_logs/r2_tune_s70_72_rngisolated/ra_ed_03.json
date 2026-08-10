@@ -1,0 +1,13 @@
+{
+  "attrs": {
+    "REPEATS_R2": 3,
+    "START_SEED_R2": 70
+  },
+  "methods": {
+    "ra_ed": {
+      "lr": 0.0005,
+      "proposal_update_every": 250,
+      "proposal_update_steps": 100
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "r2_tune_s70_72_rngisolated",
+  "exp": "r2",
+  "attrs": {"REPEATS_R2": 3, "START_SEED_R2": 70},
+  "candidates": {
+    "cnce": [
+      {"lr": 0.0005, "sigma": 0.5},
+      {"lr": 0.001, "sigma": 0.5},
+      {"lr": 0.002, "sigma": 0.5},
+      {"lr": 0.001, "sigma": 1.0}
+    ],
+    "ed": [
+      {"lr": 0.00025, "t1": 2.0, "t2": 2.0},
+      {"lr": 0.0005, "t1": 2.0, "t2": 2.0},
+      {"lr": 0.001, "t1": 2.0, "t2": 2.0},
+      {"lr": 0.0005, "t1": 1.0, "t2": 1.0}
+    ],
+    "rnce_flow": [
+      {"lr": 0.0005, "proposal_update_every": 250, "proposal_update_steps": 100},
+      {"lr": 0.001, "proposal_update_every": 250, "proposal_update_steps": 100},
+      {"lr": 0.0005, "proposal_update_every": 125, "proposal_update_steps": 100},
+      {"lr": 0.0005, "proposal_update_every": 500, "proposal_update_steps": 100}
+    ],
+    "ra_ed": [
+      {"lr": 0.0005, "proposal_update_every": 500, "proposal_update_steps": 100},
+      {"lr": 0.001, "proposal_update_every": 500, "proposal_update_steps": 100},
+      {"lr": 0.0005, "proposal_update_every": 250, "proposal_update_steps": 100},
+      {"lr": 0.0005, "proposal_update_every": 500, "proposal_update_steps": 100,
+       "proposal_lr": 0.001}
+    ]
+  }
+}

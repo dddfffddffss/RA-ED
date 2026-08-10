@@ -1,0 +1,23 @@
+claude --dangerously-skip-permissions
+
+<기본 Prompt>
+Read 'program.md' first to understand your role, constraints, and target math (RA-ED).
+
+My main training script in this directory is RA-ED/main.py. Your goal is to explore new optimization strategies or modifications to improve performance. Do not ask for my permission for each code modification or command execution, as I have started you with the auto-approve flag.
+
+--------------------
+
+We are now moving to Experiment 2 (Ring Model dynamics). 
+I want you to perform a systematic hyperparameter tuning for ALL 5 methods: `ra_ed`, `cnce`, `sm`, `ed`, and `rnce_flow`.
+
+My main script is RA-ED/main.py. The target execution command should look like `python main.py --exp 2 --method [method_name]`.
+
+Here is your mission:
+1. Run a total of 25 iterations. Distribute these iterations evenly across the 5 methods (roughly 5 attempts per method).
+2. For each method, explore its specific hyperparameters (e.g., refinement schedules, t_grid for RA-ED/RNCE, learning rates, etc.) to minimize the final KL divergence or validation metric.
+3. IMPORTANT: Ensure that modifying a parameter for one method does not negatively affect another. If variables are shared, decouple them first in the config file before tuning.
+4. Keep every single run strictly under the 5-minute wall-clock limit.
+5. Do not ask for permission. I have provided the auto-approve flag.
+6. After the 25th iteration, stop and print a comprehensive markdown table summarizing the baseline vs. optimized metric for all 5 methods.
+
+--------------------

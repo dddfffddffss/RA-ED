@@ -1,0 +1,11 @@
+{
+  "attrs": {
+    "REPEATS_2": 3,
+    "START_SEED_2": 70
+  },
+  "methods": {
+    "sm": {
+      "lr": 0.003
+    }
+  }
+}

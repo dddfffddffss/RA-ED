@@ -1,0 +1,200 @@
+[
+  {
+    "id": "ed_lr5e4_t05",
+    "method": "ed",
+    "gpu": "1",
+    "returncode": 0,
+    "elapsed_seconds": 124.1506872177124,
+    "cmd": [
+      "python3",
+      "-u",
+      "main.py",
+      "--exp",
+      "3",
+      "--method",
+      "ed",
+      "--gpu",
+      "1",
+      "--override",
+      "/home/users/dlhwadlhwa/RA-ED/tuning/sweep_logs/exp3_adaptive_rho_tune_25g_s70_72/ed_lr5e4_t05.json",
+      "--run-tag",
+      "exp3_adaptive_rho_tune_25g_s70_72_ed_lr5e4_t05"
+    ]
+  },
+  {
+    "id": "ed_lr5e4_t10",
+    "method": "ed",
+    "gpu": "3",
+    "returncode": 0,
+    "elapsed_seconds": 124.1436607837677,
+    "cmd": [
+      "python3",
+      "-u",
+      "main.py",
+      "--exp",
+      "3",
+      "--method",
+      "ed",
+      "--gpu",
+      "3",
+      "--override",
+      "/home/users/dlhwadlhwa/RA-ED/tuning/sweep_logs/exp3_adaptive_rho_tune_25g_s70_72/ed_lr5e4_t10.json",
+      "--run-tag",
+      "exp3_adaptive_rho_tune_25g_s70_72_ed_lr5e4_t10"
+    ]
+  },
+  {
+    "id": "ed_lr1e3_t05",
+    "method": "ed",
+    "gpu": "0",
+    "returncode": 0,
+    "elapsed_seconds": 126.16398215293884,
+    "cmd": [
+      "python3",
+      "-u",
+      "main.py",
+      "--exp",
+      "3",
+      "--method",
+      "ed",
+      "--gpu",
+      "0",
+      "--override",
+      "/home/users/dlhwadlhwa/RA-ED/tuning/sweep_logs/exp3_adaptive_rho_tune_25g_s70_72/ed_lr1e3_t05.json",
+      "--run-tag",
+      "exp3_adaptive_rho_tune_25g_s70_72_ed_lr1e3_t05"
+    ]
+  },
+  {
+    "id": "ed_lr1e3_t10",
+    "method": "ed",
+    "gpu": "2",
+    "returncode": 0,
+    "elapsed_seconds": 126.15697288513184,
+    "cmd": [
+      "python3",
+      "-u",
+      "main.py",
+      "--exp",
+      "3",
+      "--method",
+      "ed",
+      "--gpu",
+      "2",
+      "--override",
+      "/home/users/dlhwadlhwa/RA-ED/tuning/sweep_logs/exp3_adaptive_rho_tune_25g_s70_72/ed_lr1e3_t10.json",
+      "--run-tag",
+      "exp3_adaptive_rho_tune_25g_s70_72_ed_lr1e3_t10"
+    ]
+  },
+  {
+    "id": "raed_lr1e3_plr1e3",
+    "method": "ra_ed",
+    "gpu": "4",
+    "returncode": 0,
+    "elapsed_seconds": 322.3460214138031,
+    "cmd": [
+      "python3",
+      "-u",
+      "main.py",
+      "--exp",
+      "3",
+      "--method",
+      "ra_ed",
+      "--gpu",
+      "4",
+      "--override",
+      "/home/users/dlhwadlhwa/RA-ED/tuning/sweep_logs/exp3_adaptive_rho_tune_25g_s70_72/raed_lr1e3_plr1e3.json",
+      "--run-tag",
+      "exp3_adaptive_rho_tune_25g_s70_72_raed_lr1e3_plr1e3"
+    ]
+  },
+  {
+    "id": "raed_lr1e3_plr3e4",
+    "method": "ra_ed",
+    "gpu": "7",
+    "returncode": 0,
+    "elapsed_seconds": 324.3367130756378,
+    "cmd": [
+      "python3",
+      "-u",
+      "main.py",
+      "--exp",
+      "3",
+      "--method",
+      "ra_ed",
+      "--gpu",
+      "7",
+      "--override",
+      "/home/users/dlhwadlhwa/RA-ED/tuning/sweep_logs/exp3_adaptive_rho_tune_25g_s70_72/raed_lr1e3_plr3e4.json",
+      "--run-tag",
+      "exp3_adaptive_rho_tune_25g_s70_72_raed_lr1e3_plr3e4"
+    ]
+  },
+  {
+    "id": "raed_lr5e4_plr1e3",
+    "method": "ra_ed",
+    "gpu": "5",
+    "returncode": 0,
+    "elapsed_seconds": 328.3507761955261,
+    "cmd": [
+      "python3",
+      "-u",
+      "main.py",
+      "--exp",
+      "3",
+      "--method",
+      "ra_ed",
+      "--gpu",
+      "5",
+      "--override",
+      "/home/users/dlhwadlhwa/RA-ED/tuning/sweep_logs/exp3_adaptive_rho_tune_25g_s70_72/raed_lr5e4_plr1e3.json",
+      "--run-tag",
+      "exp3_adaptive_rho_tune_25g_s70_72_raed_lr5e4_plr1e3"
+    ]
+  },
+  {
+    "id": "raed_lr2e3_plr1e3",
+    "method": "ra_ed",
+    "gpu": "6",
+    "returncode": 0,
+    "elapsed_seconds": 332.35242772102356,
+    "cmd": [
+      "python3",
+      "-u",
+      "main.py",
+      "--exp",
+      "3",
+      "--method",
+      "ra_ed",
+      "--gpu",
+      "6",
+      "--override",
+      "/home/users/dlhwadlhwa/RA-ED/tuning/sweep_logs/exp3_adaptive_rho_tune_25g_s70_72/raed_lr2e3_plr1e3.json",
+      "--run-tag",
+      "exp3_adaptive_rho_tune_25g_s70_72_raed_lr2e3_plr1e3"
+    ]
+  },
+  {
+    "id": "raed_lr5e4_plr3e4",
+    "method": "ra_ed",
+    "gpu": "1",
+    "returncode": 0,
+    "elapsed_seconds": 324.333158493042,
+    "cmd": [
+      "python3",
+      "-u",
+      "main.py",
+      "--exp",
+      "3",
+      "--method",
+      "ra_ed",
+      "--gpu",
+      "1",
+      "--override",
+      "/home/users/dlhwadlhwa/RA-ED/tuning/sweep_logs/exp3_adaptive_rho_tune_25g_s70_72/raed_lr5e4_plr3e4.json",
+      "--run-tag",
+      "exp3_adaptive_rho_tune_25g_s70_72_raed_lr5e4_plr3e4"
+    ]
+  }
+]

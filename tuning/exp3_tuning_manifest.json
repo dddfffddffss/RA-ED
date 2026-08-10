@@ -1,0 +1,149 @@
+{
+  "name": "exp3_adaptive_rho_tune_25g_s70_72",
+  "exp": "3",
+  "attrs": {
+    "DATASETS_3": ["25gaussians"],
+    "REPEATS_3": 3,
+    "START_SEED_3": 70,
+    "EVAL_EVERY_3": 500,
+    "N_PLOT_SAMPLES_3": 32,
+    "LANGEVIN_STEPS_3": 10
+  },
+  "trials": [
+    {
+      "id": "ed_lr1e3_t05",
+      "method": "ed",
+      "override": {
+        "attrs": {
+          "DATASETS_3": ["25gaussians"],
+          "REPEATS_3": 3,
+          "START_SEED_3": 70,
+          "EVAL_EVERY_3": 500,
+          "N_PLOT_SAMPLES_3": 32,
+          "LANGEVIN_STEPS_3": 10
+        },
+        "methods": {"ed": {"lr": 0.001, "t1": 0.5, "t2": 0.5}}
+      }
+    },
+    {
+      "id": "ed_lr5e4_t05",
+      "method": "ed",
+      "override": {
+        "attrs": {
+          "DATASETS_3": ["25gaussians"],
+          "REPEATS_3": 3,
+          "START_SEED_3": 70,
+          "EVAL_EVERY_3": 500,
+          "N_PLOT_SAMPLES_3": 32,
+          "LANGEVIN_STEPS_3": 10
+        },
+        "methods": {"ed": {"lr": 0.0005, "t1": 0.5, "t2": 0.5}}
+      }
+    },
+    {
+      "id": "ed_lr1e3_t10",
+      "method": "ed",
+      "override": {
+        "attrs": {
+          "DATASETS_3": ["25gaussians"],
+          "REPEATS_3": 3,
+          "START_SEED_3": 70,
+          "EVAL_EVERY_3": 500,
+          "N_PLOT_SAMPLES_3": 32,
+          "LANGEVIN_STEPS_3": 10
+        },
+        "methods": {"ed": {"lr": 0.001, "t1": 1.0, "t2": 1.0}}
+      }
+    },
+    {
+      "id": "ed_lr5e4_t10",
+      "method": "ed",
+      "override": {
+        "attrs": {
+          "DATASETS_3": ["25gaussians"],
+          "REPEATS_3": 3,
+          "START_SEED_3": 70,
+          "EVAL_EVERY_3": 500,
+          "N_PLOT_SAMPLES_3": 32,
+          "LANGEVIN_STEPS_3": 10
+        },
+        "methods": {"ed": {"lr": 0.0005, "t1": 1.0, "t2": 1.0}}
+      }
+    },
+    {
+      "id": "raed_lr1e3_plr1e3",
+      "method": "ra_ed",
+      "override": {
+        "attrs": {
+          "DATASETS_3": ["25gaussians"],
+          "REPEATS_3": 3,
+          "START_SEED_3": 70,
+          "EVAL_EVERY_3": 500,
+          "N_PLOT_SAMPLES_3": 32,
+          "LANGEVIN_STEPS_3": 10
+        },
+        "methods": {"ra_ed": {"lr": 0.001, "proposal_lr": 0.001}}
+      }
+    },
+    {
+      "id": "raed_lr5e4_plr1e3",
+      "method": "ra_ed",
+      "override": {
+        "attrs": {
+          "DATASETS_3": ["25gaussians"],
+          "REPEATS_3": 3,
+          "START_SEED_3": 70,
+          "EVAL_EVERY_3": 500,
+          "N_PLOT_SAMPLES_3": 32,
+          "LANGEVIN_STEPS_3": 10
+        },
+        "methods": {"ra_ed": {"lr": 0.0005, "proposal_lr": 0.001}}
+      }
+    },
+    {
+      "id": "raed_lr2e3_plr1e3",
+      "method": "ra_ed",
+      "override": {
+        "attrs": {
+          "DATASETS_3": ["25gaussians"],
+          "REPEATS_3": 3,
+          "START_SEED_3": 70,
+          "EVAL_EVERY_3": 500,
+          "N_PLOT_SAMPLES_3": 32,
+          "LANGEVIN_STEPS_3": 10
+        },
+        "methods": {"ra_ed": {"lr": 0.002, "proposal_lr": 0.001}}
+      }
+    },
+    {
+      "id": "raed_lr1e3_plr3e4",
+      "method": "ra_ed",
+      "override": {
+        "attrs": {
+          "DATASETS_3": ["25gaussians"],
+          "REPEATS_3": 3,
+          "START_SEED_3": 70,
+          "EVAL_EVERY_3": 500,
+          "N_PLOT_SAMPLES_3": 32,
+          "LANGEVIN_STEPS_3": 10
+        },
+        "methods": {"ra_ed": {"lr": 0.001, "proposal_lr": 0.0003}}
+      }
+    },
+    {
+      "id": "raed_lr5e4_plr3e4",
+      "method": "ra_ed",
+      "override": {
+        "attrs": {
+          "DATASETS_3": ["25gaussians"],
+          "REPEATS_3": 3,
+          "START_SEED_3": 70,
+          "EVAL_EVERY_3": 500,
+          "N_PLOT_SAMPLES_3": 32,
+          "LANGEVIN_STEPS_3": 10
+        },
+        "methods": {"ra_ed": {"lr": 0.0005, "proposal_lr": 0.0003}}
+      }
+    }
+  ]
+}

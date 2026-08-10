@@ -1,0 +1,59 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Python
+# ─────────────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Editor / OS
+# ─────────────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Experiment output — excluded entirely (8.5 GB).
+#
+# Individually too large to push in any case: an r2 record carries
+# `result.loss` and `result.loss_steps` at one entry per training step
+# (500,000 elements each, ~12 MB per record), which puts a single
+# final_runs.jsonl at up to 734 MB against GitHub's 100 MB per-file limit.
+# To publish one specific file anyway: `git add -f <path>`.
+# ─────────────────────────────────────────────────────────────────────────────
+results/
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Data (3.1 GB).
+#
+# The synthetic ladder is not lost by ignoring it:
+# `scripts/make_dimladder_data.py` is deterministic
+# (np.random.default_rng(seed + 7919 * dim)) and reproduces every split to
+# float32 precision, so the generator in git is the real artefact.  The UCI
+# tables are third-party and belong in a download step, not in history.
+# ─────────────────────────────────────────────────────────────────────────────
+data/
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Weights and array dumps, wherever they land
+# ─────────────────────────────────────────────────────────────────────────────
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Logs and scratch
+# ─────────────────────────────────────────────────────────────────────────────
+logs/
+*.log
+backup/
+nohup.out
+
+# Kept on purpose: scripts/, modules/, Report/ (figures are the deliverable),
+# tuning/, and the top-level *.py and *.md.
+.git_old_11GB_history/

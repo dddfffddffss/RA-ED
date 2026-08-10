@@ -1,0 +1,19 @@
+{
+  "attrs": {
+    "DATASETS_3": [
+      "25gaussians"
+    ],
+    "REPEATS_3": 3,
+    "START_SEED_3": 70,
+    "EVAL_EVERY_3": 500,
+    "N_PLOT_SAMPLES_3": 32,
+    "LANGEVIN_STEPS_3": 10
+  },
+  "methods": {
+    "ed": {
+      "lr": 0.001,
+      "t1": 0.5,
+      "t2": 0.5
+    }
+  }
+}
